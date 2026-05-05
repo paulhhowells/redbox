@@ -1,0 +1,19 @@
+---
+AlignConsecutiveComments: true
+AlignTrailingComments: true
+AllowShortFunctionsOnASingleLine: Empty
+BasedOnStyle: Microsoft
+ColumnLimit: 0
+SpaceBeforeParens: Custom
+SpaceBeforeParensOptions:
+  AfterControlStatements: true
+  AfterFunctionDeclarationName: true
+  AfterFunctionDefinitionName: true
+  AfterIfMacros: true
+  AfterOverloadedOperator: false
+  BeforeNonEmptyParentheses: false
+
+UseTab: ForContinuationAndIndentation
+IndentAccessModifiers: false
+IndentWidth: 4
+TabWidth: 4
